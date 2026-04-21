@@ -1,0 +1,32 @@
+# ─── Core Framework ───
+fastapi
+uvicorn[standard]
+
+# ─── Config ───
+python-dotenv
+pydantic-settings
+
+# ─── Auth & Storage ───
+supabase
+
+# ─── LLM ───
+google-generativeai
+
+# ─── LangChain Agent (needed from Chunk 4) ───
+langchain
+langchain-google-genai
+langchain-community
+langchain-experimental
+
+# ─── Vector DB (needed from Chunk 5) ───
+faiss-cpu
+
+# ─── Data & Viz ───
+pandas
+matplotlib
+
+# ─── Web Search ───
+duckduckgo-search
+
+# ─── PDF parsing ───
+PyPDF2

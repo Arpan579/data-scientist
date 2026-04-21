@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Repositories
+.git/
+.github/
+.gitignore
+
+# IDEs
+.vscode/
+.idea/
+
+# Dynamic application data
+uploads/
+frontend/graphs/
+*.pdf
+*.csv
